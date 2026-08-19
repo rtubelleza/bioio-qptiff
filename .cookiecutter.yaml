@@ -1,0 +1,10 @@
+default_context:
+    author_name: "Rafael Tubelleza"
+    author_email: "rafaelrtubelleza@gmail.com"
+    hosting_github_username_or_org: "rtubelleza"
+    project_name: "bioio-qptiff"
+    project_slug: "bioio-qptiff"
+    python_slug: "bioio_qptiff"
+    project_short_description: "A BioIO reader plugin for PerkinElmer/Akoya QPTIFF (Vectra/Polaris/Fusion) images."
+    hosting_pypi_username: "rtubelleza"
+    license: "MIT License"
