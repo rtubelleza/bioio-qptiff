@@ -82,7 +82,7 @@ jobs:
     - name: Run Tests
       run: just test
     - name: Upload Codecov
-      uses: codecov/codecov-action@v5
+      uses: codecov/codecov-action@v7
 
   # Check package performance
 
