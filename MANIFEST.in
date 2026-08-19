@@ -1,0 +1,3 @@
+include *.md
+recursive-include bioio_qptiff *.qptiff
+exclude bioio_qptiff/tests/**
